@@ -1,6 +1,8 @@
 # 🐍 AI-Powered Snake Game
 
-An interactive Snake Game built with Python on Google Colab that utilizes classical Artificial Intelligence pathfinding algorithms to navigate the grid and avoid self-collisions.
+An academic project for the **Artificial Intelligence** course — **3rd Year, First Semester (Fall 2026)** at the Egyptian E-Learning University (EELU).
+
+This is an interactive Snake Game built with Python on Google Colab that utilizes classical AI pathfinding algorithms to navigate the grid and avoid self-collisions.
 
 ## 🚀 Features
 - **Pathfinding Algorithms:** Comparison between uninformed search (**BFS**, **DFS**) and informed search (**A***).
@@ -16,8 +18,5 @@ An interactive Snake Game built with Python on Google Colab that utilizes classi
 - Python 3
 - Google Colab
 
-## 👥 Team
-- Rawan Hamed Nabeeh
-- [Teammate Name 2]
-- [Teammate Name 3]
--
+## 👥 Collaboration
+This was a collaborative team project completed for the Artificial Intelligence course at EELU.
